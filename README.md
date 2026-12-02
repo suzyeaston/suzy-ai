@@ -1,8 +1,14 @@
 # SUZY//AI
 
+> **Development has moved (November 29, 2026).** This repository preserves the original SUZY//AI and TOAST history and a fallback checkout. The active implementation now lives in [suzyeastonca/apps/suzy-ai](https://github.com/suzyeaston/suzyeastonca/tree/main/apps/suzy-ai). Submit new TOAST/SUZY//AI changes there, not here; there is no bidirectional sync.
+>
+> **Start here:** [Current Mac setup and performance QA](https://github.com/suzyeaston/suzyeastonca/blob/main/apps/suzy-ai/LOCAL-DEVELOPMENT.md) · [Current instrument documentation](https://github.com/suzyeaston/suzyeastonca/blob/main/apps/suzy-ai/README.md) · [Project registry](https://github.com/suzyeaston/suzyeastonca/blob/main/projects.json) · [Migration history](https://github.com/suzyeaston/suzyeastonca/pull/838).
+>
+> The first solo electronic performance took place at Futureproof on October 29, 2026. The native Mac instrument uses an externally installed Google MRT2 Audio Unit and model; a public browser edition is planned, not shipped. Native audio listening and device QA remain release gates. The notes below describe the legacy checkout, not current feature or release instructions. Export recordings before switching checkouts.
+
 **A human-led, local-first musical collaborator.** Play the instrument. Shape the AI. Keep control of the sound.
 
-SUZY//AI is an open-source project by [Suzy Easton](https://www.suzyeaston.ca/) exploring live human–AI performance, musical interaction, original accompaniment, looping, memory, and cultural context. The current performance work is **The Appliance Latent Space** for Futureproof Festival in Vancouver on **October 29, 2026**.
+SUZY//AI is an open-source project by [Suzy Easton](https://www.suzyeaston.ca/) exploring live human–AI performance, musical interaction, original accompaniment, looping, memory, and cultural context. The original performance work was **The Appliance Latent Space** at Futureproof Festival in Vancouver on **October 29, 2026**.
 
 The artistic direction is informed by 1990s hip-hop and R&B, Vancouver's own musical lineage, experimental electronics and live vocal layering. The goal is a responsive bandmate, **not** an imitation of another recording artist.
 
